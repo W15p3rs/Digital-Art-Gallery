@@ -58,6 +58,8 @@ int main() {
     exhibition.addToExhibition(&gallery[0]);
     exhibition.addToExhibition(&gallery[2]);
     exhibition.showExhibition();
-    
+    gallery.sellArtwork(4);
+    exhibition.showExhibition();
+
     return 0;
 }
