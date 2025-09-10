@@ -51,6 +51,13 @@ int main() {
     gallery.addArtwork(std::move(theScream));
     gallery.addArtwork(std::move(digitalDream));
     gallery.displayGallery();
+
+
+    Exhibition exhibition;
+
+    exhibition.addToExhibition(&gallery[0]);
+    exhibition.addToExhibition(&gallery[2]);
+    exhibition.showExhibition();
     
     return 0;
 }

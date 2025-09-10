@@ -10,5 +10,11 @@ public:
   void addArtwork(Artwork&& art);
   void sellArtwork(int id);
   void displayGallery() const;
+  Artwork& operator[](size_t index) {
+        return artworks[index];
+    }
 
+    
+
+  Gallery() = default;
 };

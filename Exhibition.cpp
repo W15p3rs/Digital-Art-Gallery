@@ -1,6 +1,8 @@
 #include "Exhibition.hpp"
 #include <iostream>
 
+
+
 void Exhibition::addToExhibition(Artwork* art) {
   featuredArtworks.push_back(art);
 }
@@ -15,4 +17,8 @@ void Exhibition::showExhibition() const {
               << ", Status: " << (art->sold ? "Sold" : "Available")
               << "\n";
   }
+}
+
+Exhibition::Exhibition()
+{
 }
