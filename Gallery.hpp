@@ -11,5 +11,4 @@ public:
   void sellArtwork(int id);
   void displayGallery() const;
 
-  Gallery() = default;
 };

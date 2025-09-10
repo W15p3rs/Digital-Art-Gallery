@@ -11,7 +11,12 @@ public:
   double price;
   bool sold;
 
+    Artwork(std::string artTitle,  std::string artistFullName, int artWorkId, 
+        std::string artworkMedium, double artworkPrice,  bool soldStatus = false);
+    
+    Artwork(const Artwork& other);
 
-
-  void markAsSold();
+    Artwork(Artwork&& other);
+     
+void markAsSold();
 };
